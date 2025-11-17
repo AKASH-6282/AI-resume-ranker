@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Ranker</title>
+</head>
+<body>
+    <h2>Upload Resumes + Job Description</h2>
+
+    <form action="/rank" method="POST" enctype="multipart/form-data">
+        <label>Job Description:</label><br>
+        <textarea name="job_description" rows="6" cols="60"></textarea><br><br>
+
+        <label>Select PDF Resumes:</label>
+        <input type="file" name="resumes" multiple><br><br>
+
+        <button type="submit">Rank Resumes</button>
+    </form>
+
+</body>
+</html>
